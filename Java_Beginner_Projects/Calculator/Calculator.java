@@ -22,9 +22,9 @@ public class Calculator {// A simple calculator program.
         return a + b;
     }
 
-    // The subtraction method.
+    // The subtraction method for calculator
     public static int Sub() {
-        System.out.println("\n \tSubtraction...");
+        System.out.println("\n \tSubtraction");
         System.out.println("Enter your first number: ");
         int a = scanner.nextInt();
         System.out.println("Enter your second number: ");

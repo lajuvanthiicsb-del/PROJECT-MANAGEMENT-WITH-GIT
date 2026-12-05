@@ -30,20 +30,20 @@ public class Finder {
                 get_user_number();
             }
             else{
-                System.out.println("Thanks for using the program...Bye!");
+                System.out.println("Thanks for using the program");
             }
         }
     }
 
     void get_user_number() {
-        System.out.print("Enter the number to find the factorial: ");
+        System.out.print("Enter the number to find the factorial of num: ");
         int number = scanner.nextInt();
 
         validate_number(number);
 
 
     }
-
+//factorial finder
     void validate_number(int number){
         if (number <= 0) {
             System.out.println("Number must be greater than zero! ");

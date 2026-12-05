@@ -7,7 +7,7 @@ public class Calculator {// A simple calculator program.
 
     public static void Menu() {// A Menu method.
         System.out.println(
-                "\t A Simple Calculator program \n\t--Menu-- \n 1. Addition \n 2. Subtraction \n 3. Multiplication \n 4. Division \n 5. Exit");
+                "\t Simple Calculator program \n\t--Menu-- \n 1. Addition \n 2. Subtraction \n 3. Multiplication \n 4. Division \n 5. Exit");
         System.out.print("Enter an option: ");
     }
 
